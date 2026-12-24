@@ -44,3 +44,7 @@ legacy/pgmp-practice.html  # app PgMP cũ
 ```
 
 Thêm thư viện mới: luôn dùng `npx expo install <tên>` để lấy đúng version tương thích SDK.
+
+## Thư viện source tham khảo
+
+Danh mục engine, template, game mẫu và asset mã nguồn mở, ưu tiên đồ miễn phí: [docs/source-library](docs/source-library/README.md).
